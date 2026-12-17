@@ -2,7 +2,6 @@
   "name": "Glimta",
   "identifier": "com.glenninja.glimta.releases",
   "sourceURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/source.json",
-  "subtitle": "Glimta för iPhone",
   "description": "Osignerade byggen av Glimta. Varje version kommer automatiskt från main i glenninja/glimta.",
   "iconURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/icon.png",
   "tintColor": "#C8A24A",
@@ -11,12 +10,9 @@
       "name": "Glimta",
       "bundleIdentifier": "com.glenninja.glimta",
       "developerName": "glenninja",
-      "subtitle": "Film, serier och nyheter",
       "localizedDescription": "Hemskärmsapp för Jellyfin, Radarr och Sonarr.",
       "iconURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/icon.png",
       "tintColor": "#C8A24A",
-      "category": "entertainment",
-      "screenshots": [],
       "versions": [
         {
           "version": "0.13.1",
@@ -24,15 +20,18 @@
           "date": "2026-12-17",
           "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.1-66/Glimta.ipa",
           "size": 1759825,
-          "localizedDescription": "",
+          "localizedDescription": "Glimta 0.13.1",
           "minOSVersion": "27.0"
         }
       ],
       "version": "0.13.1",
       "versionDate": "2026-12-17",
       "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.1-66/Glimta.ipa",
-      "size": 1759825
+      "size": 1759825,
+      "screenshotURLs": [],
+      "minOSVersion": "27.0"
     }
   ],
-  "news": []
+  "news": [],
+  "website": "https://github.com/glenninja/glimta-releases"
 }
