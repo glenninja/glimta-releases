@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/source.json",
   "description": "Osignerade byggen av Glimta. Varje version kommer automatiskt från main i glenninja/glimta.",
   "iconURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/icon.png",
-  "tintColor": "#C8A24A",
+  "tintColor": "#FF9A76",
   "apps": [
     {
       "name": "Glimta",
@@ -12,7 +12,7 @@
       "developerName": "glenninja",
       "localizedDescription": "Hemskärmsapp för Jellyfin, Radarr och Sonarr.",
       "iconURL": "https://raw.githubusercontent.com/glenninja/glimta-releases/main/icon.png",
-      "tintColor": "#C8A24A",
+      "tintColor": "#FF9A76",
       "versions": [
         {
           "version": "0.13.1",
