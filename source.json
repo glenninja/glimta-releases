@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.13.4",
+          "buildVersion": "75",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.4-75/Glimta.ipa",
+          "size": 6770930,
+          "localizedDescription": "Merge pull request #13 from glenninja/claude/ios-ikon-lager",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.13.1",
           "buildVersion": "68",
           "date": "2026-12-17",
@@ -33,10 +42,10 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "0.13.1",
-      "versionDate": "2026-12-17",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.1-68/Glimta.ipa",
-      "size": 1759826,
+      "version": "0.13.4",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.4-75/Glimta.ipa",
+      "size": 6770930,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
