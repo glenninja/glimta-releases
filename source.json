@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "98",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.17.0-98/Glimta.ipa",
+          "size": 7290477,
+          "localizedDescription": "Merge pull request #37 from glenninja/claude/stoic-planck-e7lxvf",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.16.1",
           "buildVersion": "96",
           "date": "2026-12-19",
@@ -123,10 +132,10 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "0.16.1",
+      "version": "0.17.0",
       "versionDate": "2026-12-19",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.16.1-96/Glimta.ipa",
-      "size": 7119565,
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.17.0-98/Glimta.ipa",
+      "size": 7290477,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
