@@ -16,6 +16,15 @@
       "versions": [
         {
           "version": "0.19.0",
+          "buildVersion": "110",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.19.0-110/Glimta.ipa",
+          "size": 7354244,
+          "localizedDescription": "Merge pull request #46 from glenninja/tester-pa-pr",
+          "minOSVersion": "27.0"
+        },
+        {
+          "version": "0.19.0",
           "buildVersion": "106",
           "date": "2026-12-19",
           "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.19.0-106/Glimta.ipa",
@@ -160,9 +169,9 @@
         }
       ],
       "version": "0.19.0",
-      "versionDate": "2026-12-19",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.19.0-106/Glimta.ipa",
-      "size": 7354234,
+      "versionDate": "2026-12-21",
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.19.0-110/Glimta.ipa",
+      "size": 7354244,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
