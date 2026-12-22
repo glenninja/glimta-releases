@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.20.4",
+          "buildVersion": "120",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.20.4-120/Glimta.ipa",
+          "size": 7356374,
+          "localizedDescription": "Merge pull request #53 from glenninja/betyg-i-for-dig",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.20.3",
           "buildVersion": "118",
           "date": "2026-12-22",
@@ -184,21 +193,12 @@
           "size": 6770930,
           "localizedDescription": "Merge pull request #13 from glenninja/claude/ios-ikon-lager",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.13.1",
-          "buildVersion": "68",
-          "date": "2026-12-17",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.13.1-68/Glimta.ipa",
-          "size": 1759826,
-          "localizedDescription": "Merge pull request #25 from glenninja/claude/stoic-planck-e7lxvf",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.20.3",
+      "version": "0.20.4",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.20.3-118/Glimta.ipa",
-      "size": 7354757,
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.20.4-120/Glimta.ipa",
+      "size": 7356374,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
