@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.22.1",
+          "buildVersion": "129",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.22.1-129/Glimta.ipa",
+          "size": 7650539,
+          "localizedDescription": "Merge pull request #61 from glenninja/drift-och-tester",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.22.0",
           "buildVersion": "126",
           "date": "2026-12-22",
@@ -184,21 +193,12 @@
           "size": 6791584,
           "localizedDescription": "Merge pull request #30 from glenninja/claude/stoic-planck-e7lxvf",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.14.1",
-          "buildVersion": "81",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.14.1-81/Glimta.ipa",
-          "size": 6769217,
-          "localizedDescription": "Merge pull request #29 from glenninja/claude/stoic-planck-e7lxvf",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.22.0",
+      "version": "0.22.1",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.22.0-126/Glimta.ipa",
-      "size": 7650985,
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.22.1-129/Glimta.ipa",
+      "size": 7650539,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
