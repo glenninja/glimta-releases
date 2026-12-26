@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.33.4",
+          "buildVersion": "175",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.4-175/Glimta.ipa",
+          "size": 7829559,
+          "localizedDescription": "Merge pull request #87 from glenninja/mjukt-utvalt",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.33.3",
           "buildVersion": "173",
           "date": "2026-12-26",
@@ -184,21 +193,12 @@
           "size": 7568304,
           "localizedDescription": "Merge pull request #56 from glenninja/tjanster-i-appen",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.20.4",
-          "buildVersion": "120",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.20.4-120/Glimta.ipa",
-          "size": 7356374,
-          "localizedDescription": "Merge pull request #53 from glenninja/betyg-i-for-dig",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.33.3",
+      "version": "0.33.4",
       "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.3-173/Glimta.ipa",
-      "size": 7822839,
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.4-175/Glimta.ipa",
+      "size": 7829559,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
