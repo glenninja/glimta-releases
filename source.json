@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.35.0",
+          "buildVersion": "179",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.35.0-179/Glimta.ipa",
+          "size": 7927336,
+          "localizedDescription": "Merge pull request #90 from glenninja/arsbokslut",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.33.4",
           "buildVersion": "175",
           "date": "2026-12-26",
@@ -184,21 +193,12 @@
           "size": 7568414,
           "localizedDescription": "Merge pull request #57 from glenninja/ta-bort-webben",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "122",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.21.0-122/Glimta.ipa",
-          "size": 7568304,
-          "localizedDescription": "Merge pull request #56 from glenninja/tjanster-i-appen",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.33.4",
+      "version": "0.35.0",
       "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.4-175/Glimta.ipa",
-      "size": 7829559,
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.35.0-179/Glimta.ipa",
+      "size": 7927336,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
