@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.33.0",
+          "buildVersion": "165",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.0-165/Glimta.ipa",
+          "size": 7818607,
+          "localizedDescription": "Merge pull request #81 from glenninja/nyheter-fran-grunden",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.32.0",
           "buildVersion": "162",
           "date": "2026-12-25",
@@ -184,21 +193,12 @@
           "size": 7355983,
           "localizedDescription": "Merge pull request #47 from glenninja/dod-swift-kod",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.20.0",
-          "buildVersion": "112",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.20.0-112/Glimta.ipa",
-          "size": 7371434,
-          "localizedDescription": "Merge pull request #45 from glenninja/bocka-av-alla-serier",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.32.0",
-      "versionDate": "2026-12-25",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.32.0-162/Glimta.ipa",
-      "size": 7817010,
+      "version": "0.33.0",
+      "versionDate": "2026-12-26",
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.33.0-165/Glimta.ipa",
+      "size": 7818607,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
