@@ -15,6 +15,15 @@
       "tintColor": "#FF9A76",
       "versions": [
         {
+          "version": "0.36.0",
+          "buildVersion": "181",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.36.0-181/Glimta.ipa",
+          "size": 7993112,
+          "localizedDescription": "Merge pull request #92 from glenninja/historik-tidslinje",
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "0.35.0",
           "buildVersion": "179",
           "date": "2026-12-26",
@@ -184,21 +193,12 @@
           "size": 7650985,
           "localizedDescription": "Merge pull request #60 from glenninja/rattningar-app",
           "minOSVersion": "27.0"
-        },
-        {
-          "version": "0.21.1",
-          "buildVersion": "124",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.21.1-124/Glimta.ipa",
-          "size": 7568414,
-          "localizedDescription": "Merge pull request #57 from glenninja/ta-bort-webben",
-          "minOSVersion": "27.0"
         }
       ],
-      "version": "0.35.0",
-      "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.35.0-179/Glimta.ipa",
-      "size": 7927336,
+      "version": "0.36.0",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://github.com/glenninja/glimta-releases/releases/download/v0.36.0-181/Glimta.ipa",
+      "size": 7993112,
       "screenshotURLs": [],
       "minOSVersion": "27.0"
     }
